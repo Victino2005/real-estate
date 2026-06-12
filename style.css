@@ -1,0 +1,91 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --background: rgb(226, 224, 221);
+  --columns: rgb(86, 131, 234);
+  --nah-u-sabi: rgb(250, 152, 255);
+}
+
+body {
+  background-color: rgb(246, 227, 201);
+  background-image: 
+  linear-gradient(
+    rgba(0, 0, 0, 0.5),
+    rgba(0, 0, 0, 0.5)),
+    url("./construction images/real-estate-image.webp");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    font-family: "lato", sans-serif;
+    font-size: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    justify-content: space-between;
+    color: rgb(245, 245, 245);
+    padding-inline: 2rem;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  min-height: 30vh;
+}
+
+.icon-area {
+  font-size: 4rem;
+}
+
+nav a {
+  font-weight: 700;
+  font-size: 1.5rem;
+  text-decoration: underline;
+  color: whitesmoke;
+  margin-inline-start: 25px;
+  transition: color 0.3s ease ;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 40vh;
+}
+
+h1 {
+  text-transform: uppercase;
+  font-size: 3.5rem;
+  font-weight: 700;
+}
+
+p {
+  text-align: center;
+  max-width: 75%;
+}
+
+:is(input[type='button']) {
+  margin-inline-start: 10px;
+  padding-inline: 10px;
+  padding-block: 10px;
+  background-color: transparent;
+  color: whitesmoke;
+  border: 2px solid white;
+  width: 200px;
+  font-weight: 700;
+}
+
+a:hover {
+  color: rgba(0, 0, 0, 0.5);
+}
+
+:is(input[type='button']):hover {
+  background-color: rgba(0, 0, 0, 0.5);
+  border: none;
+}
